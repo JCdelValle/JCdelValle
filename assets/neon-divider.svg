@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="10" x2="1160" y2="10" stroke="url(#rail)" stroke-width="1.2" />
+  <rect x="40" y="8.5" width="180" height="3" rx="1.5" fill="url(#beam)">
+    <animate attributeName="x" values="-180;1200" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <polygon points="600,4 606,10 600,16 594,10" fill="#00F0FF" opacity="0.85">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite" />
+  </polygon>
+</svg>
